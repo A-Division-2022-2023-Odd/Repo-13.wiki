@@ -4,7 +4,7 @@
 |1|Budget of 1 Lakh|| ✔|
 |2|Dimensions with 10ft*5ft*5ft|| ✔|
 |3|sort 3 grades|| ✔|
-|4|Fully Automatic||| ✔|
+|4|Fully Automatic||✔||
 |5|Solid Colour| ✔||
 |6|To be finished in a month|| ✔|
 |7|Movable| ✔|

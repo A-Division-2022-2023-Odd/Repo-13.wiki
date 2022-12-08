@@ -1,4 +1,4 @@
-## Pertinent Information Gathering:
+## Pertinent Information Gathering: By Ankush V H
 ### Pertinent Information Gathering for Making IR Sensor Based On and Off Light is as Follows:
 |Sl. No.|Components |Funtion or Use|Mechanism/W.p|T.M.N|Links   |
 |-------|-----------|--------|-------------|-----|--------|

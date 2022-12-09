@@ -1,4 +1,4 @@
-#pertinent information 
+### #pertinent information 
 ##by pramit
 
 |sl no|components |principle| links|

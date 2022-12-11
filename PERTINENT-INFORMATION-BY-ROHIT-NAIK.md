@@ -1,4 +1,4 @@
-# pertinent information about sorting and grading machine
+##  pertinent information about sorting and grading machine
 ## by rohit naik
 |sl.no|COMPONENTS OF PART |Mechanism\working Principle identified| Links |
 |-----|-------------------|--------------------------------------|-------|

@@ -6,3 +6,5 @@
 |2|DC Motor| it helps the conveyer belt to move|https://fruitprocess.com/
 |3|specific gravity seperator|Seperating the products of the same size|https://fruitprocess.com/h
 |4|conveyer belt|it helps the in moving the item from mixed group into their respective seperate group|https://fruitprocess.com/h
+|5|Multi head weighers|It helps in combining the high speed and handling the products gently|https://www.elisamgrading.com/en/multihead_weighers.html|
+|6|mini skid steer|it picks up the fruits and puts in the basket|https://www.bigrentz.com|

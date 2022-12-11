@@ -4,8 +4,8 @@
 |1|Start to sort dry fruits acc. to their size|Start the machine|
 |||Make the WELCOME Sound|
 |||Store the dry fruits in container via inlet|
-|2|Preclean them|Move them to the cleaning unit on conveyor belt|
-|||Clean them by appropriate air pressure|
+|2|Dehydrate them|Move them to the dehydrating unit on conveyor belt|
+|||Dehydrdate them by properly|
 |3|Sort into 3 types|After cleaning move them to the sensing unit for size recognition|
 |||Stop belt for a moment|
 |||Make the sensor on and calculate the size|
@@ -19,15 +19,20 @@
 
 
 # 2.Function Tree
+![Sorting (1)](https://user-images.githubusercontent.com/119527104/206922854-cff5344a-c4ca-4bd0-a350-25d4f0069ffb.jpg)
 
-![Sorting](https://user-images.githubusercontent.com/119527104/206920562-af324c48-e82d-4440-89b3-4946ce10086d.jpg)
+
 
 # 3.Morphological chart
 
 |Sl. No.|Subfunctions|Means no. 1|Mean no. 2|Mean no. 3|
 |-------|------------|-----------|----------|----------|
-|1|Start the Machine|![Start (3)](https://user-images.githubusercontent.com/119527104/206921247-4206b465-0535-4ae2-9658-d14bae407bea.jpg)|![download (2)](https://user-images.githubusercontent.com/119527104/206921484-e7b700b6-d719-47c5-afd2-dd3f81b713f7.jpg)|![download (3) (2)](https://user-images.githubusercontent.com/119527104/206921680-fe1a8a43-8940-4df4-8ff1-1990c5b6f4d0.jpg)|
-|2|Make welcome Sound|![download (4)](https://user-images.githubusercontent.com/119527104/206921816-21e11d0d-5d13-4006-a483-e7e91fec4b93.jpg)|
+|1|Start the Machine|![Start (3)](https://user-images.githubusercontent.com/119527104/206921247-4206b465-0535-4ae2-9658-d14bae407bea.jpg) Button|![download (2)](https://user-images.githubusercontent.com/119527104/206921484-e7b700b6-d719-47c5-afd2-dd3f81b713f7.jpg) Touch Sensor|![download (3) (2)](https://user-images.githubusercontent.com/119527104/206921680-fe1a8a43-8940-4df4-8ff1-1990c5b6f4d0.jpg) Mobile App|
+|2|Make welcome Sound|![download (4) (2)](https://user-images.githubusercontent.com/119527104/206922325-b89f7af5-c705-43d7-bc28-b015225b4350.jpg)  Speaker|![download (7) (1)](https://user-images.githubusercontent.com/119527104/206924036-011448f0-7c81-4fc6-8303-01ddaf00f8b9.jpg) Buzzer|
+|3|Inlet for items|![grain-sorting-machine-factory-freshly-picked-wheat-grains-containers-225486006 (3)](https://user-images.githubusercontent.com/119527104/206922222-93ce74f9-0e40-4971-9f80-6865955b29e6.jpg) large container|||
+|4|Dehydrate them|![Tomato_in_food_dehydrator (3)](https://user-images.githubusercontent.com/119527104/206923181-9b1690b0-e806-405f-974d-cdee47e43885.jpg) Kind of equipment|![SAIREM-Sun-drying (1)](https://user-images.githubusercontent.com/119527104/206923083-5e6892ba-2720-46df-84a1-803e3ea6f808.jpg) Sun Drying|
+|5|Calculate size of nut|![download (5) (1)](https://user-images.githubusercontent.com/119527104/206923440-083f5d10-0f6f-478d-a999-e3ca3991ae77.jpg) Pixel based|||
+|6|For Locomotion|![conveyor-belt (4)](https://user-images.githubusercontent.com/119527104/206923752-325d6f1f-13ac-4ff5-9a36-7b858c98f615.jpg)|![download (6) (1)](https://user-images.githubusercontent.com/119527104/206923919-752af5cb-027c-4b7f-bc03-419ba21db80e.jpg) Gravity Conveyor|
 
 
 

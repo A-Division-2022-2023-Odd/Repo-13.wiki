@@ -3,9 +3,9 @@ PERTINENT INFORMATION BY PRAMIT
 |SLNO|COMPONENTS|PRINCIPLE|LINKS|
 |----|----------|---------|-----|
 |1|Arduino Board|
-|2|Wires|
+|2|Wires|CONNECTING THE ELECTRONIC COMPONENTS|
 |3|IR sensor|
-|4|Cardboard|
-|5|Coveyor Belt|
-|6|Servo Motors|
+|4|Cardboard|TO MAKE THE WOLE MACHINE|
+|5|Coveyor Belt|CONNECTION OF MOTOR AND THE MACHINE|
+|6|Servo Motors|IT HELPS THE CONVEYER BELT TO MOVE|
 |7|Jumpers|

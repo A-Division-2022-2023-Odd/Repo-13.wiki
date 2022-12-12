@@ -2,9 +2,9 @@ PERTINENT INFORMATION BY PRAMIT
 
 |SLNO|COMPONENTS|PRINCIPLE|LINKS|
 |----|----------|---------|-----|
-|1|
-|2|
-|3|
-|4|
-|5|
+|1|arduino
+|2|wires
+|3|IR sensor
+|4|cardboard
+|5|coveyor belt
 |6|

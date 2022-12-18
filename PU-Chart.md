@@ -9,6 +9,6 @@
 |4|Movability|
 |5|Cost|
 |6|Nature friendly|
-|7||Easy to use|
+|7|Easy to use|
 |8|Safety|
 |9|Less energy consumption|

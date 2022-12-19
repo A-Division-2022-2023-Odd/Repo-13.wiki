@@ -7,7 +7,7 @@
 |2|Maintainence|8||-|Datum|
 |3|Battery backup|6||+|Datum|
 |4|Movability|8||++|Datum|
-|5|Cost|7||++|Datum|
+|5|Cost|7||--|Datum|
 |6|User friendly|10||+|Datum|
 |7|Safety|10||-|Datum|
 |8|Less energy consumption|6||++|Datum|

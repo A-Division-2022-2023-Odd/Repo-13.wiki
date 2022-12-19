@@ -11,3 +11,6 @@
 |6|User friendly|10||+|Datum|
 |7|Safety|10||-|Datum|
 |8|Less energy consumption|6||++|Datum|
+|9|Score +|
+|10|Score -|
+|11|Total|

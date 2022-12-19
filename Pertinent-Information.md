@@ -2,8 +2,8 @@
 
 
 
-|slno| Components|Function|Mechanism|Links|
-|----|-----------|--------|---------|-----|
+|slno| Components|Function        |Mechanism|Links|
+|----|-----------|----------------|---------|-----|
 |1|Bucket storer|stores items before moving to through steel roller|AC motor|(https://youtu.be/qhlEgmVG5Cg)|
 |2|Sliver Remover (Roller Sorter)|sliver remover can clean the fruit and vegetable from unwanted remnants or pieces|centrally controlled|(https://equaprocess.com/vegetable-sorting-machines/)|
 |3|roller sorter|separation of 5 different sizes|AC motor|(https://equaprocess.com/vegetable-sorting-machines/) 

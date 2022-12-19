@@ -10,11 +10,8 @@
 |||Stop belt for a moment|
 |||Make the sensor on and calculate the size|
 |||After knowing their size move them to the respective tray size|
-|4|Pack Them|From trays move them to the packing unit|
-|||Put them into boxes or packets|
-|||Make them airtight pack|
-|||Dispence them|
-|5|Stop the Machine|Make PROCESS COMPLETED sound|
+|||Dispense them|
+|4|Stop the Machine|Make PROCESS COMPLETED sound|
 |||Turn off the machine| 
 
 

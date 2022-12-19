@@ -1,4 +1,4 @@
-# Classification of Need Statements into Constraints,Objectives and Functions Given By A Client for Designing a Sorting And Grading Machine: By Ankush V H
+# Classification of Need Statements into Constraints,Objectives and Functions Given By A Client for Designing a Sorting And Grading Machine: 
 |Sl. No.|Need Statement Given By Client|Objective|Constraint|Function|
 |-------|------------------------------|---------|----------|--------|
 |1|Budget of 1 Lakh|| ✔|

@@ -20,6 +20,20 @@
 |17|Count no. of packs packed| ✔|
 |18|User manual on Machine| ✔|||
 |19|Rubber conveyor belt|| ✔|
-|20|500kg at a time of Input|| ✔|
+|20|500gms at a time of Input|| ✔|
 |21|Seprate space of spoiled nuts||| ✔|
 |22|Pre Clean||| ✔|
+
+## Problem Defination
+
+
+We have built a machine which is called as the SORTING AND GRADING MACHINE.
+It is used to sort the input items into 3 types based on RGB colour.
+Here when we put items into inlet it goes to the sensing unit to recognise the colour
+by the installed colour sensor which is connected to the arduino board to laptop which is programmed 
+in the arduino ide.
+After getting the colour of the item the servo motor turns the sliding tray to the particular angle
+where they has to be dispensed.
+There are 3 types of colour trays RGB.
+In this way the colour sorting machine works.  
+

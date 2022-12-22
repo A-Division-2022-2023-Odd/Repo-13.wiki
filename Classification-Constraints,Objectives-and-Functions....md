@@ -1,39 +1,31 @@
-# Classification of Need Statements into Constraints,Objectives and Functions Given By A Client for Designing a Sorting And Grading Machine: 
-|Sl. No.|Need Statement Given By Client|Objective|Constraint|Function|
-|-------|------------------------------|---------|----------|--------|
-|1|Budget of 1 Lakh|| ✔|
-|2|Dimensions with 10ft*5ft*5ft|| ✔|
-|3|sort into only 3 grades|| ✔|
-|4|Fully Automatic|✔|||
-|5|Solid Colour| ✔||
-|6|To be finished in a month|| ✔|
-|7|Movable| ✔|
-|8|24hrs operative| | ✔|
-|9|Required a key to strt or stp| ✔|
-|10|Battery Backup| ✔|
-|11|Requires Less Maintainence| ✔|
-|12|Manual Button instead of Screentouch| ✔|
-|13|Weight measured after sorting is done||| ✔|
-|14|Safe Machine to use| ✔|
-|15|Notification when inlet is 0||| ✔|
-|16|Less power consumption| ✔|||
-|17|Count no. of packs packed| ✔|
-|18|User manual on Machine| ✔|||
-|19|Rubber conveyor belt|| ✔|
-|20|500gms at a time of Input|| ✔|
-|21|Seprate space of spoiled nuts|✔|||
+# 2 Problem Defination
+### 2.1 Classification of Answers into Constraints,Objectives and Functions for Designing a Sorting And Grading Machine: 
+|Sl. No.|Answers Given By Client|Objective/Constraint/Function|
+|-------|------------------------------|-----------------------------|
+|1|Budget of maximum 5-6k|Constraint|
+|2|Dimensions with 6ft x 4ft x 4ft|Constraint|
+|3|sort into 3 types|Function|
+|4|Fully Automatic|Objective|
+|5|Solid Colour|Objective|
+|6|To be finished in a month|Constraint|
+|7|Movable|Objective|
+|8|Should operative 5-6hrs consecutively|Constraint| 
+|9|Required a key to strt or stp|Objective as well as function| 
+|10|Battery Backup|Objective|
+|11|Requires Less Maintainence|Objective| 
+|12|Safe Machine to use|Objective|
+|13|Notify when inlet is 0|Function|
+|14|Less power consumption|Objective|
+|15|500*800gms at a time of Input|Objective|
+|16|Seprate space of spoiled fruits|Objective|
+|17|Sort into small,big and very big size|Function|
+|18|Fruits need to be sorted|Objective|
+|19|Notify when process is completed|Function|
+|20|Glow a bulb if bins are full|Function|
 
 
-## Problem Defination
-
-
-We have built a machine which is called as the SORTING AND GRADING MACHINE.
-It is used to sort the input items into 3 types based on RGB colour.
-Here when we put items into inlet it goes to the sensing unit to recognise the colour
-by the installed colour sensor which is connected to the arduino board to laptop which is programmed 
-in the arduino ide.
-After getting the colour of the item the servo motor turns the sliding tray to the particular angle
-where they has to be dispensed.
-There are 3 types of colour trays RGB.
-In this way the colour sorting machine works.  
+## Problem Definition
+ 
+We were given to build a sorting and grading machine which can sort the fruits or nuts like chikoo,gauva,apple,dates,almonds,wallnuts at different time with respect to their size i.e diameter.
+It is ecofriendly in nature.It works 5-6 hrs consecutivly and can complete 3 cycles without any glitch.It's dimensions are 6ft x 4ft x 4ft.It allows you to put 500-800gms at time of input via inlet.It ca sort the fruits or dryfruits into small,big and very big size.It is build opaque.It looks bit attractive as it is in solid colour.It also notifies us when inlet is empty and the bins are full by glowing a bulb. 
 

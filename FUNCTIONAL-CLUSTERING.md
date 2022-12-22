@@ -1,22 +1,22 @@
-FUNCTIONAL CLUSTERING
+# Functional Clustering
 
-|SLNO|    UNITS|
-|----|----------|
+|SLNO|UNITS|
+|----|-----|
 |1|SORTING UNITS|
 |2|DISPENSING UNITS|
 |3|INDICATION UNITS|
 
 
-|PICKING UNITS|SORTING UNITS|STORING UNITS|
-|-------------|-------------|-------------|
+|Sorting|Dispencing|Indication|
+|------|----------|----------|
 |MATERIAL INTERACTION|
 |DATA INTERACTION|
 |SPATIAL INTERACTION|
 
 
 
-|SORTING UNITS|PICKING UNITS|STORING UNITS|
-|-------------|-------------|-------------|
+|Dispencing|Sorting|Indication|
+|----------|-------|----------|
 |MATERIAL INTERACTION|
 |DATA INTERACTION|
 |SPATIAL INTERACTION|
@@ -25,8 +25,8 @@ FUNCTIONAL CLUSTERING
 
 
 
-|STORING UNITS|PICKING UNITS|SORTING UNITS|
-|-------------|-------------|-------------|
+|Indication|Sorting|Dispencing|
+|----------|-------|----------|
 |MATERIAL INTERACTION|
 |DATA INTERACTION|
 |SPATIAL INTERACTION|

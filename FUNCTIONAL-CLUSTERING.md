@@ -2,31 +2,38 @@
 
 |SLNO|Subsystems of Machine|
 |----|-----|
-|1|Sorting Units|
-|2|Dispensing Units|
-|3|Indication Units|
+|1|Indicator|
+|2|Counter|
+|3|Sorter|
+|4|Collector|
 
+|Indicator|Counter|Sorter|Collector|
+|---------|-------|------|---------|
+|Material Interaction|-|-||
+|Data Interaction|✔|✔|
+|Spatial Interaction|-|-|
 
-|Sorting|Dispencing|Indication|
-|------|----------|----------|
-|Material Interaction|✔|-|
+|Counting|Indicator|Sorter|Collector|
+|-------|---------|------|---------|
+|Material Interaction|-|-||
 |Data Interaction|✔|✔|
 |Spatial Interaction|-|-|
 
 
 
-|Dispencing|Sorting|Indication|
-|----------|-------|----------|
-|Material Interaction|-|-|
-|Data Interaction|✔|✔|
+
+
+|Sorter|Collector|Counting|Indicator|
+|------|---------|--------|---------|
+|Material Interaction|✔|✔|✔|
+|Data Interaction|✔|✔||
 |Spatial Interaction|-|-|
 
 
+|Collector|Indicator|Counting|Sorter|
+|---------|---------|--------|------|
+|Material Interaction||||
+|Data Interaction||||
+|Spatial Interaction|
 
 
-
-|Indication|Sorting|Dispencing|
-|----------|-------|----------|
-|Material Interaction|✔|-|
-|Data Interaction|✔|✔|
-|Spatial Interaction|-|-|

@@ -36,5 +36,5 @@ Advantages of Grading
 -------------------------------------------------------------------------------------------------------------------------------------------
 |6|By grading, there is fairness to both Buyers and Sellers.
 -----------------------------------------------------------
-|7|Properly graded vegetables and fruits are purchased by the consumer easily without inspection
+|7|Properly graded and fruits are purchased by the consumer easily without inspection
 -------------------------------------------------------------------------------------------------

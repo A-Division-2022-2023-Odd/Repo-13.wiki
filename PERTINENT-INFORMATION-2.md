@@ -20,3 +20,21 @@ Importance:-This process separates your produce on the basis of shape, weight, s
 |7|IR Sensor|Indication for storage of beans|https://youtu.be/qhlEgmVG5Cg
 |8|Speaker|For making of welcome and finish sound|https://youtu.be/qhlEgmVG5Cg
 |9|LED Light|For glowing of the light for indication and sensing|https://youtu.be/qhlEgmVG5Cg|
+
+---------------------
+Advantages of Grading
+---------------------
+|1|Losses of the selling price due to the presence of substandard products or specimens can be easily avoided.
+--------------------------------------------------------------------------------------------------------------
+|2|It increased marketing efficiency by facilitating buying and selling products without personal selection.
+-----------------------------------------------------------------------------------------------------------
+|3|Grading enhanced to set a reasonable price for graded products.
+-----------------------------------------------------------------
+|4|High marketing costs in packing and transportation can be avoided by grading.
+--------------------------------------------------------------------------------
+|5|In grading, diseased and defective specimens are not damaged due to diseased specimens’ contact and thus get a high price in the market.
+-------------------------------------------------------------------------------------------------------------------------------------------
+|6|By grading, there is fairness to both Buyers and Sellers.
+-----------------------------------------------------------
+|7|Properly graded vegetables and fruits are purchased by the consumer easily without inspection
+-------------------------------------------------------------------------------------------------

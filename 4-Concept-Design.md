@@ -16,6 +16,9 @@
 
 ## 4.2 Justifications
 
+![Justification edit](https://user-images.githubusercontent.com/119527104/209161737-846bc828-2c2e-4749-a905-1628e9638036.png)
+
+
 ## 4.3 Selected Design
 
 ![Nandish](https://user-images.githubusercontent.com/119527104/209160097-0a349ff9-3161-40eb-a34a-b66c462497a2.jpg)

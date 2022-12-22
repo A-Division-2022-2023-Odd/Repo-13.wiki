@@ -11,7 +11,7 @@
 |------|----------|----------|
 |Material Interaction|✔|-|
 |Data Interaction|✔|✔|
-|Spatial Interaction|-|✔|
+|Spatial Interaction|-|-|
 
 
 

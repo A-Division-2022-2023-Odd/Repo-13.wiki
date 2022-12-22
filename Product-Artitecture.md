@@ -9,22 +9,22 @@
 
 |Indicator|Sorter|Collector|
 |---------|------|---------|
-|Material Interaction||||
-|Data Interaction||||
-|Spatial Interaction||||
+|Material Interaction| ❌| ❌| 
+|Data Interaction| ✔| ❌|
+|Spatial Interaction| ❌| ❌|
 
 |Sorter |Indicator|Collector|
 |-------|---------|---------|
-|Material Interaction||||
-|Data Interaction||||
-|Spatial Interaction||||
+|Material Interaction | ❌| ✔|
+|Data Interaction| ✔| ❌|
+|Spatial Interaction| ❌| ❌| ✔|
 
 
 
 |Collector|Sorter|Indicator|
 |---------|---------|------|
-|Material Interaction||||
-|Data Interaction||||
-|Spatial Interaction|||
+|Material Interaction| ✔| ❌|
+|Data Interaction| ❌| ✔|
+|Spatial Interaction| ✔| ❌|
 
 

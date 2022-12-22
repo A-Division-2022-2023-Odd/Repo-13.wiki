@@ -1,5 +1,5 @@
-# Functional Clustering
-
+# Interaction between the subsystem
+  ---------------------------------
 |SLNO|Subsystems of Machine|
 |----|---------------------|
 |1|Indicator|
@@ -10,30 +10,28 @@
 |Indicator|Counter|Sorter|Collector|
 |---------|-------|------|---------|
 |Material Interaction||||
-|Data Interaction|✔|✔|
-|Spatial Interaction|-|-|
+|Data Interaction||||
+|Spatial Interaction||||
 
 |Counting|Indicator|Sorter|Collector|
 |-------|---------|------|---------|
-|Material Interaction|-|-||
-|Data Interaction|✔|✔|
-|Spatial Interaction|-|-|
-
-
+|Material Interaction||||
+|Data Interaction||||
+|Spatial Interaction||||
 
 
 
 |Sorter|Collector|Counting|Indicator|
 |------|---------|--------|---------|
-|Material Interaction|✔|✔|✔|
-|Data Interaction|✔|✔||
-|Spatial Interaction|-|-|
+|Material Interaction||||
+|Data Interaction||||
+|Spatial Interaction|||
 
 
 |Collector|Indicator|Counting|Sorter|
 |---------|---------|--------|------|
 |Material Interaction||||
 |Data Interaction||||
-|Spatial Interaction|
+|Spatial Interaction||||
 
 

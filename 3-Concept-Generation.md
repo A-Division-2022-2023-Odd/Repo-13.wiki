@@ -33,25 +33,25 @@
 
 # 4.Concept Designs
 
-### Design 1:
+## Design 1:
 
 ![Ankush](https://user-images.githubusercontent.com/119527104/209158872-1fa7fe83-d9f8-4cb9-aafc-c370e565618e.jpg)
 
 
-### Design 2:
+## Design 2:
 
 ![rohit](https://user-images.githubusercontent.com/119588056/209083206-230d150d-288c-42eb-9725-961a684e805a.jpg)
 
-### Design 3:
+## Design 3:
 
 ![Om](https://user-images.githubusercontent.com/119527104/209158771-820a0e8c-7231-48d7-b1bc-b9b03fa21120.jpg)
 
 
-### Design 4:
+## Design 4:
 
 ![Nandish](https://user-images.githubusercontent.com/119527104/209156127-4c05a640-042d-4786-9884-e1cc19d4b4c9.jpg)
 
-### Design 5:
+## Design 5:
 
 ![Pramit](https://user-images.githubusercontent.com/119527104/209158923-f8fcc3d3-61cb-4fad-aade-fd5f9d43862c.jpg)
 

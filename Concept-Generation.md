@@ -4,14 +4,12 @@
 |1|Start to sort dry fruits acc. to their size|Start the machine|
 |||Make the WELCOME Sound|
 |||Store the dry fruits in container via inlet|
-|2|Dehydrate them|Move them to the dehydrating unit on conveyor belt|
-|||Dehydrdate them by properly|
-|3|Sort into 3 types|After cleaning move them to the sensing unit for size recognition|
+|2|Sort into 3 types|After cleaning move them to the sensing unit for size recognition|
 |||Stop belt for a moment|
 |||Make the sensor on and calculate the size|
 |||After knowing their size move them to the respective tray size|
 |||Dispense them|
-|4|Stop the Machine|Make PROCESS COMPLETED sound|
+|3|Stop the Machine|Make PROCESS COMPLETED sound|
 |||Turn off the machine| 
 
 

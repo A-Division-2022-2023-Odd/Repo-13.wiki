@@ -3,8 +3,8 @@
 |-------|------------------------------|---------|----------|--------|
 |1|Budget of 1 Lakh|| ✔|
 |2|Dimensions with 10ft*5ft*5ft|| ✔|
-|3|sort 3 grades|| ✔|
-|4|Fully Automatic||✔||
+|3|sort into only 3 grades|| ✔|
+|4|Fully Automatic|✔|||
 |5|Solid Colour| ✔||
 |6|To be finished in a month|| ✔|
 |7|Movable| ✔|
@@ -21,8 +21,8 @@
 |18|User manual on Machine| ✔|||
 |19|Rubber conveyor belt|| ✔|
 |20|500gms at a time of Input|| ✔|
-|21|Seprate space of spoiled nuts||| ✔|
-|22|Pre Clean||| ✔|
+|21|Seprate space of spoiled nuts|✔|||
+
 
 ## Problem Defination
 

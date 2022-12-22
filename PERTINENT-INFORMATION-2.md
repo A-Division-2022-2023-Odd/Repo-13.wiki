@@ -18,4 +18,4 @@ Importance:-This process separates your produce on the basis of shape, weight, s
 |6|Aurdino|For controlling the machine|https://youtu.be/qhlEgmVG5Cg
 |7|IR Sensor|Indication for storage of beans|https://youtu.be/qhlEgmVG5Cg
 |8|Speaker|For making of welcome and finish sound|https://youtu.be/qhlEgmVG5Cg
-|9|LED Light|For glowing of the light for indication and sensing|
+|9|LED Light|For glowing of the light for indication and sensing|https://youtu.be/qhlEgmVG5Cg|

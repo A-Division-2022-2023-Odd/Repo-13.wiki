@@ -38,4 +38,3 @@ It is ecofriendly in nature.It works 5-6 hrs consecutivly and can complete 3 cyc
 |3|Sort into 3 different sizes|
 |4|Notify when inlet is zero|
 |5|Start and Stop|
-|6|

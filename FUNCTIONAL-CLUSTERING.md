@@ -17,7 +17,7 @@
 
 |Dispencing|Sorting|Indication|
 |----------|-------|----------|
-|Material Interaction|✔|-|
+|Material Interaction|-|-|
 |Data Interaction|✔|✔|
 |Spatial Interaction|-|-|
 

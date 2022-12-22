@@ -10,4 +10,4 @@
 |4|Rubber conveyor belt|Transporting items to storage containers after sorting|AC motor|(https://youtu.be/qhlEgmVG5Cg)|
 |5|Arduino board|For controlling the machine|electronic data based|https://youtu.be/4DbrWAGDADs|
 |6|Colour Sensor|For sensing the colour of the fruit|Electronic|https://youtu.be/qhlEgmVG5Cg|
-|7|Speakers or Buzzers|For making the welcome or process completion sound|Electronic|
+|7|Speakers or Buzzers|For making the welcome or process completion sound|Electronic|https://www.indiamart.com/proddetail/automobile-buzzers-2344795473.html|

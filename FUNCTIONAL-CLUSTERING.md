@@ -1,7 +1,7 @@
 # Functional Clustering
 
 |SLNO|Subsystems of Machine|
-|----|-----|
+|----|---------------------|
 |1|Indicator|
 |2|Counter|
 |3|Sorter|

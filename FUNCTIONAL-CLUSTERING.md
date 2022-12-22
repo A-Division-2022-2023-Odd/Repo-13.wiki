@@ -9,7 +9,7 @@
 
 |Indicator|Counter|Sorter|Collector|
 |---------|-------|------|---------|
-|Material Interaction|-|-||
+|Material Interaction||||
 |Data Interaction|✔|✔|
 |Spatial Interaction|-|-|
 

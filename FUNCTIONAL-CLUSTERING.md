@@ -1,25 +1,25 @@
 # Functional Clustering
 
-|SLNO|UNITS|
+|SLNO|Subsystems of Machine|
 |----|-----|
-|1|SORTING UNITS|
-|2|DISPENSING UNITS|
-|3|INDICATION UNITS|
+|1|Sorting Units|
+|2|Dispensing Units|
+|3|Indication Units|
 
 
 |Sorting|Dispencing|Indication|
 |------|----------|----------|
-|MATERIAL INTERACTION|✔|-|
-|DATA INTERACTION|✔|✔|
-|SPATIAL INTERACTION|-|✔|
+|Material Interaction|✔|-|
+|Data Interaction|✔|✔|
+|Spatial Interaction|-|✔|
 
 
 
 |Dispencing|Sorting|Indication|
 |----------|-------|----------|
-|MATERIAL INTERACTION|✔|-|
-|DATA INTERACTION|✔|✔|
-|SPATIAL INTERACTION|-|-|
+|Material Interaction|✔|-|
+|Data Interaction|✔|✔|
+|Spatial Interaction|-|-|
 
 
 
@@ -27,6 +27,6 @@
 
 |Indication|Sorting|Dispencing|
 |----------|-------|----------|
-|MATERIAL INTERACTION|✔|-|
-|DATA INTERACTION|✔|✔|
-|SPATIAL INTERACTION|-|-|
+|Material Interaction|✔|-|
+|Data Interaction|✔|✔|
+|Spatial Interaction|-|-|

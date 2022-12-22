@@ -1,3 +1,4 @@
+Sorting:-arrange [systematically](https://www.google.com/search?rlz=1C1CHBD_enIN1034IN1034&q=systematically&si=AC1wQDBHJtotQ-AZuT5_ynI4NgddzEOOjFqtAarj59KwQBMlPUqnd1-n8TTTv6QhFMdbKC-uCFUx7WFVmlVrPOiEuxecf6PcU8kxT8VUT2l9x926d8RYXOc%3D&expnd=1) in groups; separate according to type
 
 Grading:-the act of classifying something on a scale by quality, rank, size, or progression, etc.
 

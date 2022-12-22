@@ -1,4 +1,3 @@
-# 2 Problem Defination
 ### 2.1 Classification of Answers into Constraints,Objectives and Functions for Designing a Sorting And Grading Machine: 
 |Sl. No.|Answers Given By Client|Objective/Constraint/Function|
 |-------|------------------------------|-----------------------------|

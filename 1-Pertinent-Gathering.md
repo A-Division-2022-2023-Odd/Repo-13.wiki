@@ -15,7 +15,7 @@ Importance:-This process separates your produce on the basis of shape, weight, s
 |2|Storage belt for inlet|For storing of the beans|https://youtu.be/qhlEgmVG5Cg
 |3|Gravity fall slant tray|Sliding of the fruit|https://youtu.be/qhlEgmVG5Cg
 |4|Roller conveyer belt|Seperation of the fruits according to size|https://youtu.be/qhlEgmVG5Cg
-|5|AC Motor|For rolling the conveyer belt|https://youtu.be/qhlEgmVG5Cg
+|5|AC Motor|For rotating the conveyer belt|https://youtu.be/qhlEgmVG5Cg
 |6|Aurdino|For controlling the machine|https://youtu.be/qhlEgmVG5Cg
 |7|IR Sensor|Indication for storage of beans|https://youtu.be/qhlEgmVG5Cg
 |8|Speaker|For making of welcome and finish sound|https://youtu.be/qhlEgmVG5Cg

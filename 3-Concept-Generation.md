@@ -39,9 +39,8 @@
 
 
 ## Design 2:
+![Rohit](https://user-images.githubusercontent.com/119588056/209373471-3b47290e-480c-40e9-9136-e596c9d3d44a.jpg)
 
-
-![WhatsApp Image 2022-12-23 at 21 10 11](https://user-images.githubusercontent.com/119588056/209372805-39440dad-0111-4929-8477-7314e4addf9c.jpg)
 
 ## Design 3:
 

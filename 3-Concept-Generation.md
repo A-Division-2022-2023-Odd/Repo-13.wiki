@@ -40,7 +40,8 @@
 
 ## Design 2:
 
-![rohit](https://user-images.githubusercontent.com/119588056/209083206-230d150d-288c-42eb-9725-961a684e805a.jpg)
+
+![WhatsApp Image 2022-12-23 at 21 10 11](https://user-images.githubusercontent.com/119588056/209372805-39440dad-0111-4929-8477-7314e4addf9c.jpg)
 
 ## Design 3:
 

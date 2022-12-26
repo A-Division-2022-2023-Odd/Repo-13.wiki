@@ -12,12 +12,12 @@ Importance:-This process separates your produce on the basis of shape, weight, s
 |sl no|Components|Mechanism|Links|
 |-----|----------|---------|-----|
 |1|Switch|Turn on and off|https://youtu.be/qhlEgmVG5Cg
-|2|Storage belt for inlet|For storing of the beans|https://youtu.be/qhlEgmVG5Cg
+|2|Storage belt for inlet|For storing of the bins|https://youtu.be/qhlEgmVG5Cg
 |3|Gravity fall slant tray|Sliding of the fruit|https://youtu.be/qhlEgmVG5Cg
 |4|Roller conveyer belt|Seperation of the fruits according to size|https://youtu.be/qhlEgmVG5Cg
 |5|AC Motor|For rotating the conveyer belt|https://youtu.be/qhlEgmVG5Cg
 |6|Aurdino|For controlling the machine|https://youtu.be/qhlEgmVG5Cg
-|7|IR Sensor|Indication for storage of beans|https://youtu.be/qhlEgmVG5Cg
+|7|IR Sensor|Indication for storage of bins|https://youtu.be/qhlEgmVG5Cg
 |8|Speaker|For making of welcome and finish sound|https://youtu.be/qhlEgmVG5Cg
 |9|LED Light|For glowing of the light for indication and sensing|https://youtu.be/qhlEgmVG5Cg|
 

@@ -6,7 +6,6 @@ Need Statement:- A dry fruit processing and packing industry requires a machine 
 
 Generally, the fruits are graded based on size, weight, specific gravity, color, variety, etc. Size grading is predominantly followed in almost all types of fruits based on size. The fruits are graded as small, medium, large, and extra-large. Based on maturity, the fruits are graded as [immature, properly mature, and over mature](https://agriculturistmusa.com/differentiate-between-physiological-maturity-and-horticultural-maturity/).
 
-
 Importance:-This process separates your produce on the basis of shape, weight, size, appearance, and color. It sifts good produce from undesirable materials such as stones, leaves, debris, and also immature or rotten produce. Sorting ensures that only your good quality produce passes forward for further processing/the market.
 
 |sl no|Components|Mechanism|Links|

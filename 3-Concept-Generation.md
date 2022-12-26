@@ -49,7 +49,8 @@
 
 ## Design 4:
 
-![Nandish](https://user-images.githubusercontent.com/119527104/209156127-4c05a640-042d-4786-9884-e1cc19d4b4c9.jpg)
+![IMG_1457](https://user-images.githubusercontent.com/119557516/209494909-bad37ba8-1e3b-42f8-a877-0e92ece5a84d.jpeg)
+
 
 ## Design 5:
 

@@ -21,4 +21,4 @@
 
 ## 4.3 Selected Design: Designed by Nandish
 
-![Nandish](https://user-images.githubusercontent.com/119527104/209160097-0a349ff9-3161-40eb-a34a-b66c462497a2.jpg)
+![IMG_1457](https://user-images.githubusercontent.com/119557516/209495160-16ce96bf-df94-47b7-abc5-c5482784839a.jpeg)

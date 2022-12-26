@@ -5,7 +5,7 @@
 |||Indication|
 |||Sense the items|
 |||Move for sorting process|
-|2|Sort the input items in 3|Transport the items to roller conveyor|
+|2|Sort the input items in 3 types|Transport the items to roller conveyor|
 |||The items will fall in bin 1 whose size is small|
 |||The items which didnt fell will fall into bin 2 whose size is big|
 |||The items which didnt fell will fall into bin 3 whose size is very big|

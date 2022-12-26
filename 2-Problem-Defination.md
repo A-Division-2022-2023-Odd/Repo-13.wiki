@@ -15,7 +15,7 @@
 |12|Safe Machine to use|Objective|
 |13|Notify when inlet is 0|Function|
 |14|Less power consumption|Objective|
-|15|500*800gms at a time of Input|Objective|
+|15|500 or 800gms at a time of Input|Objective|
 |16|Seprate space of spoiled fruits|Objective|
 |17|Sort into small,big and very big size|Function|
 |18|Fruits need to be sorted|Objective|

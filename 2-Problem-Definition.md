@@ -2,8 +2,8 @@
 |Sl. No.|Answers Given By Client|Objective/Constraint/Function|
 |-------|------------------------------|-----------------------------|
 |1|Budget of maximum 5-6k|Constraint|
-|2|Dimensions with 6ft x 4ft x 4ft|Constraint|
-|3|sort into 3 types|Function|
+|2|Dimensions with 3ft x 2ft x 2ft|Constraint|
+|3|Sort into 3 types|Function|
 |4|Semi Automatic|Objective|
 |5|Solid Colour|Objective|
 |6|To be finished in a month|Constraint|
@@ -37,3 +37,4 @@ It is ecofriendly in nature.It works 5-6 hrs consecutivly and can complete 3 cyc
 |3|Sort into 3 different sizes|
 |4|Notify when inlet is zero|
 |5|Start and Stop|
+|6|Store the input items|

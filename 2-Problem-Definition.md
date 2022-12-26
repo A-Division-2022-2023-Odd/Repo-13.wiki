@@ -26,7 +26,7 @@
 ### 2.2 Problem Definition
  
 Design a sorting and grading machine which can sort the fruits or nuts like chikoo,gauva,apple,dates,almonds,wallnuts at different time with respect to their size i.e diameter.
-It is ecofriendly in nature.It works 5-6 hrs consecutivly and can complete 3 cycles without any glitch.It's dimensions are 6ft x 4ft x 4ft.It allows you to put 500-800gms at time of input via inlet.It ca sort the fruits or dryfruits into small,big and very big size.It is build opaque.It looks bit attractive as it is in solid colour.It also notifies us when inlet is empty and the bins are full by glowing a bulb.It is mainly very helpful for vendors and farmers.
+It is ecofriendly in nature.It works 5-6 hrs consecutivly and can complete 3 cycles without any glitch.It's dimensions are 3ft x 2ft x 2ft.It allows you to put 500-800gms at time of input via inlet.It ca sort the fruits or dryfruits into small,big and very big size.It is build opaque.It looks bit attractive as it is in solid colour.It also notifies us when inlet is empty and the bins are full by glowing a bulb.It is mainly very helpful for vendors and farmers.
 
 ### 2.3 Estabilishing the Functions
 

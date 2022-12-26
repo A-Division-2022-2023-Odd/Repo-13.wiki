@@ -3,7 +3,7 @@
 |-------|-----------------------|---------------------------|
 |1|Start the Machine|Switch on the machine|
 |||Indication|
-|||Sense the presence of items|
+|||Sense the items|
 |||Move for sorting process|
 |2|Sort the input items in 3|Transport the items to roller conveyor|
 |||The items will fall in bin 1 whose size is small|

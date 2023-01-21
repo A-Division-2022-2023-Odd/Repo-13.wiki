@@ -10,7 +10,7 @@
 
 |sl no|part name|material with which part is made up of|description|quantity|fabrication|
 |-----|---------|--------------------------------------|-----------|--------|-----------|
-|1|auirdino|mega 2560|aurdino mega 2560|1|-|
+|1|arduino|mega 2560|aurdino mega 2560|1|-|
 |2|IR sensor|-|object sensing|3|-|
 |3|LED lights|-|for indication|3|-|
 |4|roller conveyer|pvc\steel|for movment and sorting|3|cutting,bending,shaping|

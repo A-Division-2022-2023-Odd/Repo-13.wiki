@@ -4,7 +4,7 @@
 
 ## 2.Flowchart:
 
-![IMG-20230119-WA0000](https://user-images.githubusercontent.com/119527104/213387732-57174923-34d9-4a70-afa8-8e57ae0d998f.jpg)
+https://drive.google.com/file/d/1HyhN34DzK23Eqq_0YK1ayLw7TDmO-YIi/view?usp=sharing
 
 ## 3.BOM
 

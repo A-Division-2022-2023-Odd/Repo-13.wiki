@@ -18,3 +18,7 @@ Bill of materials
 Flow cha
 
 ![image](https://user-images.githubusercontent.com/119588056/213941954-3dcfa5fe-56d5-454b-ac9c-55c0f2b20b6f.png)
+
+3 d model
+
+

@@ -14,3 +14,8 @@ Bill of materials
 |3|LED lights|-|for indication|3|-|
 |4|roller conveyer|pvc\steel|for movment and sorting|3|cutting,bending,shaping|
 |5|slant tray|steel\plastic|gravity fall|1|cutting shaping|
+
+Flow chart
+
+[my presentation of conveyor.pptx](https://github.com/A-Division-2022-2023-Odd/Repo-13/files/10475575/my.presentation.of.conveyor.pptx)
+

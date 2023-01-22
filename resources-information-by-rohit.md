@@ -15,7 +15,6 @@ Bill of materials
 |4|roller conveyer|pvc\steel|for movment and sorting|3|cutting,bending,shaping|
 |5|slant tray|steel\plastic|gravity fall|1|cutting shaping|
 
-Flow chart
+Flow cha
 
-[my presentation of conveyor.pptx](https://github.com/A-Division-2022-2023-Odd/Repo-13/files/10475575/my.presentation.of.conveyor.pptx)
-
+![image](https://user-images.githubusercontent.com/119588056/213941954-3dcfa5fe-56d5-454b-ac9c-55c0f2b20b6f.png)

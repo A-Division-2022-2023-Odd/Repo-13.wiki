@@ -1,4 +1,4 @@
-Circuit diag
+Circuit diagram
 
 ![download](https://user-images.githubusercontent.com/119588056/213938459-63ae3cc0-0e11-4388-9a03-259ff21dbbef.png)
 
@@ -15,7 +15,7 @@ Bill of materials
 |4|roller conveyer|pvc\steel|for movment and sorting|3|cutting,bending,shaping|
 |5|slant tray|steel\plastic|gravity fall|1|cutting shaping|
 
-Flow cha
+Flow chart
 
 ![image](https://user-images.githubusercontent.com/119588056/213941954-3dcfa5fe-56d5-454b-ac9c-55c0f2b20b6f.png)
 

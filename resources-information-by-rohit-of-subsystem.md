@@ -1,6 +1,9 @@
 ## Circuit diagram
 
 ![download](https://user-images.githubusercontent.com/119588056/213938459-63ae3cc0-0e11-4388-9a03-259ff21dbbef.png)
+![Funky Jaiks](https://user-images.githubusercontent.com/119527104/213931557-8ab0bcaf-6b64-4676-b1b6-4c2d4af39287.png)
+
+
 
 
 

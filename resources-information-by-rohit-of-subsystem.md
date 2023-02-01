@@ -20,8 +20,9 @@
 
 
 ## Flow chart
+![ROHIT FLOWCHART 2](https://user-images.githubusercontent.com/119588056/216056342-eaaa22ea-eb9b-4d50-89e2-b411ecdadaba.png)
 
-![ROHIT NEW FLOW CHART](https://user-images.githubusercontent.com/119588056/216055713-c0d82530-c364-4008-82a5-1cd74383624e.png)
+
 ## 3 d model
 
 

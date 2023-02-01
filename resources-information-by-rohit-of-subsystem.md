@@ -20,9 +20,11 @@
 
 ## Flow chart
 
-![image](https://user-images.githubusercontent.com/119588056/213941954-3dcfa5fe-56d5-454b-ac9c-55c0f2b20b6f.png)
+![2023-02-01 (2)](https://user-images.githubusercontent.com/119588056/216055013-402c91ea-34fb-4099-b78e-b4a6ab0f4e4c.png)
 
 ## 3 d model
+
+
 
 
 ![sorting and grading machine](https://user-images.githubusercontent.com/119588056/215572708-7291e780-bda5-4440-90bd-286698704653.png)

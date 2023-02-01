@@ -18,10 +18,10 @@
 |4|roller conveyer|pvc\steel|for movment and sorting|3|cutting,bending,shaping|
 |5|slant tray|steel\plastic|gravity fall|1|cutting shaping|
 
+
 ## Flow chart
 
-![2023-02-01 (2)](https://user-images.githubusercontent.com/119588056/216055013-402c91ea-34fb-4099-b78e-b4a6ab0f4e4c.png)
-
+![ROHIT NEW FLOW CHART](https://user-images.githubusercontent.com/119588056/216055713-c0d82530-c364-4008-82a5-1cd74383624e.png)
 ## 3 d model
 
 

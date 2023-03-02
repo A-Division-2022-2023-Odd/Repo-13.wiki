@@ -1,4 +1,4 @@
-# 1.Functions
+# 3.1.Functions
 |Sl. No.|Functions from User POV|Functions from Designer Pov|
 |-------|-----------------------|---------------------------|
 |1|Start the Machine|Switch on the machine|
@@ -12,14 +12,14 @@
 |||If one of the three bins get filled completly the IR Sensor will sense it and turns on the bulb|
 |3|Stop the Machine|When the process gets completed turn off the machine manually|
 
-# 2.Function Tree
+# 3.2.Function Tree
 
 
 ![p1gkt2o6km74a1qta3lb18qfjqv4-1](https://user-images.githubusercontent.com/119527104/209152630-ea5e1975-59d3-4638-8c55-e962cd3f1b1b.jpg)
 
 
 
-# 3.Morphological chart
+# 3.3.Morphological chart
 
 |Sl. No.|Subfunctions|Means no. 1|Mean no. 2|Mean no. 3|
 |-------|------------|-----------|----------|----------|
@@ -31,7 +31,7 @@
 |6|For Packing|![download (8) (1)](https://user-images.githubusercontent.com/119527104/206924353-5db58996-7bfb-4e61-9a58-5e8d81b1153a.jpg)Plastic Covers|Paper Boxes ![c1fsa_512 (1)](https://user-images.githubusercontent.com/119527104/206924445-f7c7c593-0442-42be-8744-2ca1d65269c6.jpg)|Plastic Boxes![51c5Oh7ztCL _SL1018_ (1)](https://user-images.githubusercontent.com/119527104/206924590-8b2e9637-5687-44b9-aecb-2643cca0db25.jpg)|
 
 
-# 4.Concept Designs
+# 3.4.Concept Designs
 
 ## Design 1:
 
